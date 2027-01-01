@@ -49,6 +49,8 @@ Fehler je 100 Nachrichten des Nutzers.
 | Nov 2026 | 01.11.–09.11. | 279 | 101 | 36,2 |
 | Dez 2026 | 01.12.–31.12. | 1283 | 534 | 41,6 |
 
+![Fehler je 100 Nachrichten des Nutzers](images/fehlerquote.png)
+
 ## Welche Regeln verletzt wurden
 
 Zahl der Fehler und Anteil an allen Fehlern mit Regelnummer. Ein Fehler kann gegen mehrere Regeln verstoßen. In Klammern steht die Nummer der Regel.
@@ -168,6 +170,8 @@ Token, die Claudes Fehler gekostet haben, gemessen in den Sitzungsprotokollen vo
 | Schätzung | ohne „Beginn:“ im Fund nur die letzte Runde gezählt, oder Redewendung statt Kennung |
 | Näherung | gemischter Aufruf nach Werkzeugen geteilt |
 
+![Fehler-Token je Tag](images/fehler-token-je-tag.png)
+
 ### Je Jahr und je Monat
 
 | Zeitraum | Nutzer | Selbst | Hook | Sperre | Fehler gesamt | Davon neu | Verbrauch gesamt | Anteil | Hinweis |
@@ -178,6 +182,8 @@ Token, die Claudes Fehler gekostet haben, gemessen in den Sitzungsprotokollen vo
 - Neue Token machen 2,1 % aller Fehler-Token aus. Der Rest wurde erneut aus dem Zwischenspeicher gelesen.
 - Auf Fehler, die der Nutzer beanstandet hat, entfallen 63,0 % der Fehler-Token. Auf zurückgewiesene Antworten und gesperrte Befehle entfallen 30,8 %.
 - Die höchste Tagessumme war 73.828.994 am 18.12.2026, der höchste Tagesanteil 87,7 % am 31.12.2026.
+
+![Fehler-Token je Tag im Dezember 2026, alle Spalten](images/fehler-token-tabelle.png)
 
 <details>
 <summary><b>Alle 31 Tage</b></summary>

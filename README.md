@@ -183,6 +183,8 @@ Tokens that Claude's errors have cost, measured in the Claude Code session logs 
 - Errors the user objected to account for 63.0% of error tokens. Rejected replies and blocked commands account for 30.8%.
 - The highest daily total was 73,828,994 on 2026-12-18. The highest daily share was 87.7% on 2026-12-31.
 
+![Error tokens per day in December 2026, all columns](images/error-tokens-table.png)
+
 <details>
 <summary><b>All 31 days</b></summary>
 
